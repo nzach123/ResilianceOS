@@ -6,106 +6,10 @@
     <meta name="theme-color" content="#121212" />
     <title>ResilienceOS | OSINT Response Platform</title>
     <meta name="description" content="Low-bandwidth, offline-first OSINT dashboard for emergency response." />
-    <style>
-      /* 
-       * RESILIENCE OS - CRITICAL DESIGN SYSTEM
-       * Optimized for: High Contrast, Low Glare, Low Bandwidth
-       */
-      :root {
-        /* Palette */
-        --bg-root: #0a0a0a;
-        --bg-surface: #1a1a1a;
-        --bg-surface-raised: #2a2a2a;
-        --bg-highlight: #333333;
-        
-        --text-high: #ededed;
-        --text-med: #a0a0a0;
-        --text-low: #606060;
-
-        /* Semantics */
-        --color-accent: #fbbf24; /* Amber-400 - Action/Focus */
-        --color-success: #10b981; /* Emerald-500 - Verified/Open */
-        --color-warning: #f59e0b; /* Amber-500 - Unverified/Caution */
-        --color-danger: #ef4444; /* Red-500 - Blocked/Threat */
-        --color-info: #3b82f6; /* Blue-500 - Links/Data */
-
-        /* Spacing & Layout */
-        --space-xs: 4px;
-        --space-sm: 8px;
-        --space-md: 16px;
-        --space-lg: 24px;
-        
-        --radius: 6px;
-        --border-width: 1px;
-      }
-
-      /* Base Reset & Typography */
-      *, *::before, *::after { box-sizing: border-box; }
-      
-      body {
-        margin: 0;
-        background-color: var(--bg-root);
-        color: var(--text-high);
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        line-height: 1.5;
-        -webkit-font-smoothing: antialiased;
-        -webkit-tap-highlight-color: transparent;
-      }
-
-      /* Accessibility Focus Rings */
-      :focus-visible {
-        outline: 3px solid var(--color-accent);
-        outline-offset: 2px;
-      }
-
-      /* Typography Hierarchy */
-      h1, h2, h3 { margin-top: 0; line-height: 1.2; }
-      h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
-      h2 { font-size: 1.25rem; font-weight: 600; color: var(--text-high); margin-bottom: var(--space-md); }
-      h3 { font-size: 1rem; font-weight: 600; color: var(--text-med); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--space-sm); }
-      p { margin-bottom: var(--space-md); max-width: 65ch; }
-      small { font-size: 0.875rem; color: var(--text-med); }
-
-      /* Utility Containers */
-      .app-shell {
-        display: flex;
-        flex-direction: column;
-        min-height: 100vh;
-      }
-
-      /* Layout */
-      main {
-        flex: 1;
-        width: 100%;
-        max-width: 900px;
-        margin: 0 auto;
-        padding: var(--space-md);
-      }
-      
-      /* Card Interactivity */
-      .card-interactive {
-        position: relative;
-        transition: transform 0.1s ease, background-color 0.2s ease, border-color 0.2s ease;
-      }
-      
-      .card-interactive:hover {
-        background-color: var(--bg-surface-raised);
-        border-color: var(--text-low);
-      }
-      
-      .card-interactive:active {
-        transform: scale(0.98);
-        background-color: var(--bg-highlight);
-        border-color: var(--color-accent);
-      }
-
-      /* Print Optimization for SitReps */
-      @media print {
-        body { background: white; color: black; }
-        .no-print { display: none; }
-        a[href]::after { content: " (" attr(href) ")"; }
-      }
-    </style>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script type="importmap">
 {
   "imports": {
@@ -117,7 +21,7 @@
 </script>
 </head>
   <body>
-    <div id="root" class="app-shell"></div>
-    <script type="module" src="/index.tsx"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
